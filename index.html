@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CozyCrochet - Handmade Crochet Store</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Header / Navigation -->
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <h1>🧶 CozyCrochet</h1>
+                    <p>Handmade with Love</p>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="categories.html">Categories</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="mobile-menu">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h2>Handmade Crochet Treasures</h2>
+                <p>Beautiful, unique, and cozy crochet items made with love just for you. Each piece is carefully
+                    crafted to bring warmth and joy to your home.</p>
+                <div class="hero-buttons">
+                    <a href="products.html" class="btn btn-primary">Shop Now</a>
+                    <a href="https://wa.me/923254049702" target="_blank" class="btn btn-whatsapp">
+                        <i class="fab fa-whatsapp"></i> Order on WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature">
+                    <i class="fas fa-hands"></i>
+                    <h3>Handmade</h3>
+                    <p>Each item is uniquely crafted by hand</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-leaf"></i>
+                    <h3>Eco-Friendly</h3>
+                    <p>Using sustainable and soft yarns</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-truck"></i>
+                    <h3>Fast Delivery</h3>
+                    <p>Nationwide shipping available</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-heart"></i>
+                    <h3>Custom Orders</h3>
+                    <p>Custom designs made just for you</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Categories -->
+    <section class="categories-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Shop by Category</h2>
+                <p>Explore our beautiful crochet collections</p>
+            </div>
+            <div class="categories-grid">
+                <div class="category-card" onclick="location.href='products.html?category=baby'">
+                    <div class="category-icon">👶</div>
+                    <h3>Baby Items</h3>
+                    <p>Blankets, booties & hats</p>
+                </div>
+                <div class="category-card" onclick="location.href='products.html?category=home'">
+                    <div class="category-icon">🏠</div>
+                    <h3>Home Decor</h3>
+                    <p>Blankets, pillows & more</p>
+                </div>
+                <div class="category-card" onclick="location.href='products.html?category=wearable'">
+                    <div class="category-icon">🧥</div>
+                    <h3>Wearables</h3>
+                    <p>Scarves, sweaters & shawls</p>
+                </div>
+                <div class="category-card" onclick="location.href='products.html?category=toys'">
+                    <div class="category-icon">🧸</div>
+                    <h3>Amigurumi Toys</h3>
+                    <p>Cute crochet animals & dolls</p>
+                </div>
+                <div class="category-card" onclick="location.href='products.html?category=accessories'">
+                    <div class="category-icon">👜</div>
+                    <h3>Accessories</h3>
+                    <p>Bags, keychains & more</p>
+                </div>
+                <div class="category-card" onclick="location.href='products.html?category=gifts'">
+                    <div class="category-icon">🎁</div>
+                    <h3>Gift Sets</h3>
+                    <p>Perfect gift packages</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="featured-products">
+        <div class="container">
+            <div class="section-header">
+                <h2>Featured Products</h2>
+                <p>Our most loved crochet creations</p>
+            </div>
+            <div class="products-grid" id="featured-products">
+                <!-- Products loaded via JavaScript -->
+            </div>
+            <div class="view-all">
+                <a href="products.html" class="btn btn-outline">View All Products →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- How to Order -->
+    <section class="how-to-order">
+        <div class="container">
+            <div class="section-header">
+                <h2>How to Order</h2>
+                <p>Getting your favorite crochet items is easy!</p>
+            </div>
+            <div class="steps-grid">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <i class="fas fa-search"></i>
+                    <h3>Browse Products</h3>
+                    <p>Explore our collection and find what you love</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <i class="fab fa-whatsapp"></i>
+                    <h3>Contact on WhatsApp</h3>
+                    <p>Click the WhatsApp button to message us</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <i class="fas fa-comment-dots"></i>
+                    <h3>Discuss Details</h3>
+                    <p>Tell us product, quantity, and custom requests</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <i class="fas fa-truck"></i>
+                    <h3>Get Delivery</h3>
+                    <p>We'll confirm order and deliver to your doorstep</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter / Contact -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Have Questions?</h2>
+                <p>Email us or reach out on WhatsApp - we'd love to hear from you!</p>
+                <div class="contact-buttons">
+                    <a href="https://wa.me/923254049702" target="_blank" class="btn btn-whatsapp-large">
+                        <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+                    </a>
+                    <a href="mailto:uk7500217@gmail.com" class="btn btn-email">
+                        <i class="fas fa-envelope"></i> Send Email
+                    </a>
+                </div>
+                <div class="contact-info">
+                    <p><i class="fab fa-whatsapp"></i> +92 325 4049702</p>
+                    <p><i class="fas fa-envelope"></i> uk7500217@gmail.com</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>🧶 CozyCrochet</h3>
+                    <p>Creating beautiful, handmade crochet items with love and care. Each piece is unique and made just
+                        for you.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="https://wa.me/923254049702" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="categories.html">Categories</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="products.html?category=baby">Baby Items</a></li>
+                        <li><a href="products.html?category=home">Home Decor</a></li>
+                        <li><a href="products.html?category=wearable">Wearables</a></li>
+                        <li><a href="products.html?category=toys">Amigurumi Toys</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <ul>
+                        <li><i class="fab fa-whatsapp"></i> +92 325 4049702</li>
+                        <li><i class="fas fa-envelope"></i> uk7500217@gmail.com</li>
+                        <li><i class="fas fa-clock"></i> 10:00 AM - 8:00 PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 CozyCrochet. All rights reserved. Handmade with ❤️ in Pakistan</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="products-data.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
